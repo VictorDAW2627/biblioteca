@@ -6,7 +6,7 @@ use Illuminate\Support\Facades\Route;
     return view('welcome');
 });*/
 
-/* Ejemplos Tema 2
+/* Ejemplos Tema 2 Rutas
 
 Route::get('salut', function () {
     return 'Hola món!';
@@ -40,7 +40,7 @@ Route::get('saludo/{nombre?}/{id?}', function ($nombre = "Invitado", $id = 0) {
 
 */
 
-/* 
+/* Ejemplos Tema 3 Vistas
 
 Route::get('/', function () {
     return view('inicio');
@@ -51,8 +51,6 @@ return view('inicio'),['nombre' => $nombre, ...]);
 return view('inicio', compact('nombre'));
 Route::view('/', 'inicio', ['nombre' => 'Pepe']);
 
-*/
-
 Route::get('/', function () {
     $nombre = "Pepe";
     return view('inicio')->with('nombre', $nombre);
@@ -60,7 +58,28 @@ Route::get('/', function () {
 
 Route::get('listado_libros', function () {
     return "Este es el listado de libros";
-});
+})->name("listado_libros");
+
+Route::view('/', 'landing.index')->name('home');
+Route::view('/about', 'landing.about')->name('about');
+Route::view('/services', 'landing.services')->name('services');
+Route::view('/contact', 'landing.contact')->name('contact');
+
+Route::get('listado', function() {
+$libros = array(
+array("titulo" => "El juego de Ender",
+"autor" => "Orson Scott Card"),
+array("titulo" => "La tabla de Flandes",
+"autor" => "Arturo Pérez Reverte"),
+array("titulo" => "La historia interminable",
+"autor" => "Michael Ende"),
+array("titulo" => "El Señor de los Anillos",
+"autor" => "J.R.R. Tolkien")
+);
+return view('listado', compact('libros'));
+})->name('listado_libros');
+
+*/
 
 // Ejercicio 8.1
 
