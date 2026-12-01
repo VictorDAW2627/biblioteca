@@ -1,8 +1,7 @@
-@extends('landing.layouts.landing')
-@section('title', 'Inicio')
-@section('header')
-    <h1>Bienvenido a nuestra web</h1>
-@endsection
-@section('content')
-    <p>Esta es la página de inicio.</p>
+@extends('landing.layouts.serpis_travel')
+@section('titulo', 'Home')
+
+@section('contenido')
+    <h1>Serpis Travel</h1>
+    <div class="contenedor"><img id="portada" src="{{ asset('assets/images/portada.png') }}" alt="Portada"></div>
 @endsection
