@@ -5,4 +5,9 @@
 @endsection
 @section('content')
     <p>Descripción de nuestros servicios.</p>
+    <div class="card">
+        <h2>Peón</h2>
+        <img src="{{ asset('assets/images/servicios.png') }}" alt="Servicio" width="128px">
+        <p>¿Mas trabajo?</p>
+    </div>
 @endsection

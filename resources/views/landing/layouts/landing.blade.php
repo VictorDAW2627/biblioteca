@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
     <title>
         @yield('title')
     </title>
