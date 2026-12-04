@@ -82,7 +82,7 @@ return view('listado', compact('libros'));
 */
 
 //Route::view('/', 'landing.index')->name('home');
-Route::view('/', 'productos');
+Route::view('/', 'peliculas');
 Route::view('/services', 'landing.services')->name('services');
 Route::view('/contact', 'landing.contact')->name('contact');
 
@@ -103,7 +103,13 @@ Route::get('/eliminar-nota', function () {
         return 'Nota eliminada con éxito';
     }
     return 'No hay notas para eliminar';
-});*/
+});
+
+Route::view('/', 'productos');
+
+
+
+*/
 
 // Ejercicio 8.1
 
